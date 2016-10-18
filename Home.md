@@ -1,6 +1,6 @@
 这是抽取的公司的一套文档，进行了简单的整理出来形成模块；现在只是做了一个简单的抽取独立，以后还会一步步的进行更新。    
 
-1. Getting Start(开始)
+1. Getting Started(开始)
 [使用前准备](https://github.com/ReconcileMySelf/hdcsd-ui/wiki/使用前的准备)
-2. Use Guide(使用手册)
+2. User Guide(使用手册)
 [使用手册](https://github.com/ReconcileMySelf/hdcsd-ui/wiki/使用)
