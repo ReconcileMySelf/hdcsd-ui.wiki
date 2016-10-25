@@ -4,3 +4,5 @@
 [使用前准备](https://github.com/ReconcileMySelf/hdcsd-ui/wiki/使用前的准备)
 2. User Guide(使用手册)
 [使用手册](https://github.com/ReconcileMySelf/hdcsd-ui/wiki/使用)
+3. 头部和侧边栏菜单
+[头部和侧边栏菜单](https://github.com/ReconcileMySelf/hdcsd-ui/wiki/头部和侧边栏菜单)
